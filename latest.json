@@ -1,13 +1,14 @@
 {
-  "version": "1.2.5",
-  "file": "core-1.2.5.asar",
-  "sha256": "5b56bccc7fccc97aacf110b8d7077b6bf5924e9e6d5ae4edd1e9b4dd55ec3ab7",
-  "notes": "Вход в бота по API-ключу Stake, без логина и пароля",
+  "version": "1.2.6",
+  "file": "core-1.2.6.asar",
+  "sha256": "78bd40ff429f27dd049bcae55e080cb10d8eba750d8fdb37cb2e01783b5b17f9",
+  "notes": "Ставка в рублях/долларах как на Stake; бот больше не останавливается на «Please slow down», а сам сбавляет темп",
   "allowed": [
     "41dfd40c796b331cb9ff18de7788f4fbf5a9874b17f1c58597d2f77116fb0f2c",
     "19ac7a476aa79e012e69c4b2c758480c7837aeb461a6538b2f10b1f6ab2a3c0a",
     "434d0362913c569b04dae8d0d32cdfa9780348e72f7989bf61dc765e77c747ba",
     "eb1a1878ebfc58a76eb484fe301f1ad852a4892e3b1cfd730bd9c3a630eede78",
-    "27f158dc5e792f280fe6e32e617a93203c3e1a4e85f0640eeae3fe55520fd27c"
+    "27f158dc5e792f280fe6e32e617a93203c3e1a4e85f0640eeae3fe55520fd27c",
+    "5b56bccc7fccc97aacf110b8d7077b6bf5924e9e6d5ae4edd1e9b4dd55ec3ab7"
   ]
 }

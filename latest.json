@@ -1,11 +1,12 @@
 {
-  "version": "1.2.3",
-  "file": "core-1.2.3.asar",
-  "sha256": "eb1a1878ebfc58a76eb484fe301f1ad852a4892e3b1cfd730bd9c3a630eede78",
-  "notes": "4 новых темы и фона: фиолетовый неон, золото, огонь, лёд",
+  "version": "1.2.4",
+  "file": "core-1.2.4.asar",
+  "sha256": "27f158dc5e792f280fe6e32e617a93203c3e1a4e85f0640eeae3fe55520fd27c",
+  "notes": "Баланс сверху как на Stake, звук выигрыша, все зеркала Stake с автопереключением",
   "allowed": [
     "41dfd40c796b331cb9ff18de7788f4fbf5a9874b17f1c58597d2f77116fb0f2c",
     "19ac7a476aa79e012e69c4b2c758480c7837aeb461a6538b2f10b1f6ab2a3c0a",
-    "434d0362913c569b04dae8d0d32cdfa9780348e72f7989bf61dc765e77c747ba"
+    "434d0362913c569b04dae8d0d32cdfa9780348e72f7989bf61dc765e77c747ba",
+    "eb1a1878ebfc58a76eb484fe301f1ad852a4892e3b1cfd730bd9c3a630eede78"
   ]
 }

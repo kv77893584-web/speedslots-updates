@@ -1,11 +1,9 @@
 {
-  "version": "1.7.3",
-  "file": "core-1.7.3.asar",
-  "sha256": "67b83e88a8d13ef6689f882ac053d89eab529b35345369cd354bb01e509c8291",
-  "notes": "Окно ставки закрывается (✕, фон, Esc); номер ставки для копирования; тёмные выпадающие списки; Chicken: Скопировать формат ставки",
+  "version": "1.7.5",
+  "file": "core-1.7.5.asar",
+  "sha256": "a83a4a5e5839502bbc6efdb7e6846261cab14abd843b4efd8f21b80f61642d7b",
+  "notes": "Кнопка: скопировать формат активации промокода",
   "allowed": [
-    "78bd40ff429f27dd049bcae55e080cb10d8eba750d8fdb37cb2e01783b5b17f9",
-    "c1169f5bf77b40ace82518e58bdae2b5a1af1b9a1cc8be9899d8d77b44d5a566",
     "331ed2d683f3cf6668e0c331414d13a2a933b0746d3554faf03683304750fa96",
     "fd3539b24394d1537852e2f6bac268d6a74dc2074d50ce03c91f0c7c89670f8c",
     "704d9546c0180ab494bcef05f02745fa3f3e9d3bf61381166744068078cf2a10",
@@ -13,6 +11,8 @@
     "e86b9598c08fffb58b34ab2d6ff2488840f758b80655589baea70e1de4dec76d",
     "15361cbe4ede725f9a9f3a715ca66c8809c8bec1b25ae879e0de18bedeb30cad",
     "47460adbad05b9a6ff7efa3bbbabd18ecde7a86675be32677a959e433f4a81e3",
-    "54664f226740935031e98703c3e3855dc7cd4a5c6df0ffe95e292301e0664384"
+    "54664f226740935031e98703c3e3855dc7cd4a5c6df0ffe95e292301e0664384",
+    "67b83e88a8d13ef6689f882ac053d89eab529b35345369cd354bb01e509c8291",
+    "29b0cab2e5ca0b5d85e1503ec6bc078a8c9f116c35af8c466eb76aa5b277511c"
   ]
 }

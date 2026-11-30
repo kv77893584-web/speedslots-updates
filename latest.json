@@ -1,10 +1,9 @@
 {
-  "version": "1.5.1",
-  "file": "core-1.5.1.asar",
-  "sha256": "72f69c3c629e1b41393dabd8e6d05af5f18d4fbbfcc16edbf662f4daaa93d764",
-  "notes": "Dragon Tower и Pump исправлены, Darts/Cases — запасные форматы; колесо раскрашено сразу; Plinko без линии; Baccarat — стол с фишками; вход на сайт по API-ключу",
+  "version": "1.6.0",
+  "file": "core-1.6.0.asar",
+  "sha256": "e86b9598c08fffb58b34ab2d6ff2488840f758b80655589baea70e1de4dec76d",
+  "notes": "Flip с монетами, Chicken как на Stake, Darts через новый формат; вход через Google; номер ставки копируется как на Stake; жидкое стекло; живой фон; сброс времени; игр на сиде; скрытие ключа",
   "allowed": [
-    "19ac7a476aa79e012e69c4b2c758480c7837aeb461a6538b2f10b1f6ab2a3c0a",
     "434d0362913c569b04dae8d0d32cdfa9780348e72f7989bf61dc765e77c747ba",
     "eb1a1878ebfc58a76eb484fe301f1ad852a4892e3b1cfd730bd9c3a630eede78",
     "27f158dc5e792f280fe6e32e617a93203c3e1a4e85f0640eeae3fe55520fd27c",
@@ -13,6 +12,7 @@
     "c1169f5bf77b40ace82518e58bdae2b5a1af1b9a1cc8be9899d8d77b44d5a566",
     "331ed2d683f3cf6668e0c331414d13a2a933b0746d3554faf03683304750fa96",
     "fd3539b24394d1537852e2f6bac268d6a74dc2074d50ce03c91f0c7c89670f8c",
-    "704d9546c0180ab494bcef05f02745fa3f3e9d3bf61381166744068078cf2a10"
+    "704d9546c0180ab494bcef05f02745fa3f3e9d3bf61381166744068078cf2a10",
+    "72f69c3c629e1b41393dabd8e6d05af5f18d4fbbfcc16edbf662f4daaa93d764"
   ]
 }

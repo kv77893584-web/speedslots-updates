@@ -1,11 +1,9 @@
 {
-  "version": "1.7.1",
-  "file": "core-1.7.1.asar",
-  "sha256": "47460adbad05b9a6ff7efa3bbbabd18ecde7a86675be32677a959e433f4a81e3",
-  "notes": "Отблагодарить: кошелёк с адресами и QR; кнопка автора ведёт в Telegram; Chicken — больше вариантов формата",
+  "version": "1.7.3",
+  "file": "core-1.7.3.asar",
+  "sha256": "67b83e88a8d13ef6689f882ac053d89eab529b35345369cd354bb01e509c8291",
+  "notes": "Окно ставки закрывается (✕, фон, Esc); номер ставки для копирования; тёмные выпадающие списки; Chicken: Скопировать формат ставки",
   "allowed": [
-    "27f158dc5e792f280fe6e32e617a93203c3e1a4e85f0640eeae3fe55520fd27c",
-    "5b56bccc7fccc97aacf110b8d7077b6bf5924e9e6d5ae4edd1e9b4dd55ec3ab7",
     "78bd40ff429f27dd049bcae55e080cb10d8eba750d8fdb37cb2e01783b5b17f9",
     "c1169f5bf77b40ace82518e58bdae2b5a1af1b9a1cc8be9899d8d77b44d5a566",
     "331ed2d683f3cf6668e0c331414d13a2a933b0746d3554faf03683304750fa96",
@@ -13,6 +11,8 @@
     "704d9546c0180ab494bcef05f02745fa3f3e9d3bf61381166744068078cf2a10",
     "72f69c3c629e1b41393dabd8e6d05af5f18d4fbbfcc16edbf662f4daaa93d764",
     "e86b9598c08fffb58b34ab2d6ff2488840f758b80655589baea70e1de4dec76d",
-    "15361cbe4ede725f9a9f3a715ca66c8809c8bec1b25ae879e0de18bedeb30cad"
+    "15361cbe4ede725f9a9f3a715ca66c8809c8bec1b25ae879e0de18bedeb30cad",
+    "47460adbad05b9a6ff7efa3bbbabd18ecde7a86675be32677a959e433f4a81e3",
+    "54664f226740935031e98703c3e3855dc7cd4a5c6df0ffe95e292301e0664384"
   ]
 }

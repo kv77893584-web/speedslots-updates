@@ -1,10 +1,9 @@
 {
-  "version": "1.6.0",
-  "file": "core-1.6.0.asar",
-  "sha256": "e86b9598c08fffb58b34ab2d6ff2488840f758b80655589baea70e1de4dec76d",
-  "notes": "Flip с монетами, Chicken как на Stake, Darts через новый формат; вход через Google; номер ставки копируется как на Stake; жидкое стекло; живой фон; сброс времени; игр на сиде; скрытие ключа",
+  "version": "1.7.0",
+  "file": "core-1.7.0.asar",
+  "sha256": "15361cbe4ede725f9a9f3a715ca66c8809c8bec1b25ae879e0de18bedeb30cad",
+  "notes": "Flip одной ставкой (как просит Stake), Chicken — поиск шага; иксы меньше 1× красные; ползунок Скорость; ARS; затемнение стекла и свечение; Отблагодарить; помощь со входом через Google; фон без квадратов",
   "allowed": [
-    "434d0362913c569b04dae8d0d32cdfa9780348e72f7989bf61dc765e77c747ba",
     "eb1a1878ebfc58a76eb484fe301f1ad852a4892e3b1cfd730bd9c3a630eede78",
     "27f158dc5e792f280fe6e32e617a93203c3e1a4e85f0640eeae3fe55520fd27c",
     "5b56bccc7fccc97aacf110b8d7077b6bf5924e9e6d5ae4edd1e9b4dd55ec3ab7",
@@ -13,6 +12,7 @@
     "331ed2d683f3cf6668e0c331414d13a2a933b0746d3554faf03683304750fa96",
     "fd3539b24394d1537852e2f6bac268d6a74dc2074d50ce03c91f0c7c89670f8c",
     "704d9546c0180ab494bcef05f02745fa3f3e9d3bf61381166744068078cf2a10",
-    "72f69c3c629e1b41393dabd8e6d05af5f18d4fbbfcc16edbf662f4daaa93d764"
+    "72f69c3c629e1b41393dabd8e6d05af5f18d4fbbfcc16edbf662f4daaa93d764",
+    "e86b9598c08fffb58b34ab2d6ff2488840f758b80655589baea70e1de4dec76d"
   ]
 }

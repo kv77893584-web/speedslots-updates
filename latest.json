@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
-  "file": "core-1.4.0.asar",
-  "sha256": "331ed2d683f3cf6668e0c331414d13a2a933b0746d3554faf03683304750fa96",
-  "notes": "Все Originals (Baccarat на обе стороны, Keno/Wheel/Roulette и др. — повтор ставки), новые карточки игр, анимации, VIP-прогресс, яркость/темнота фона",
+  "version": "1.4.1",
+  "file": "core-1.4.1.asar",
+  "sha256": "fd3539b24394d1537852e2f6bac268d6a74dc2074d50ce03c91f0c7c89670f8c",
+  "notes": "Фон больше не лагает: меньше линий, без размытия, движение через видеокарту",
   "allowed": [
     "41dfd40c796b331cb9ff18de7788f4fbf5a9874b17f1c58597d2f77116fb0f2c",
     "19ac7a476aa79e012e69c4b2c758480c7837aeb461a6538b2f10b1f6ab2a3c0a",
@@ -11,6 +11,7 @@
     "27f158dc5e792f280fe6e32e617a93203c3e1a4e85f0640eeae3fe55520fd27c",
     "5b56bccc7fccc97aacf110b8d7077b6bf5924e9e6d5ae4edd1e9b4dd55ec3ab7",
     "78bd40ff429f27dd049bcae55e080cb10d8eba750d8fdb37cb2e01783b5b17f9",
-    "c1169f5bf77b40ace82518e58bdae2b5a1af1b9a1cc8be9899d8d77b44d5a566"
+    "c1169f5bf77b40ace82518e58bdae2b5a1af1b9a1cc8be9899d8d77b44d5a566",
+    "331ed2d683f3cf6668e0c331414d13a2a933b0746d3554faf03683304750fa96"
   ]
 }

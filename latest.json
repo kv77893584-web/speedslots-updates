@@ -1,11 +1,9 @@
 {
-  "version": "1.8.0",
-  "file": "core-1.8.0.asar",
-  "sha256": "328442a5dcf8308651ae93842d414f750d841f19de3140f871e411f9af3cece4",
-  "notes": "Онвин/онлосс, смена сида каждые N, Limbo случайный икс, Keno шансы и иксы, режим «только бот», плавающая панель с балансом, предупреждение о мин. ставке, таймауты, исправления VIP/Plinko/анимаций/вёрстки",
+  "version": "1.9.1",
+  "file": "core-1.9.1.asar",
+  "sha256": "ff75648c4984dfaaadeed691addeb4df1c85561749ff92c4f87877ae2864dff7",
+  "notes": "Слоты: быстрые спины без анимации для Pragmatic Play + Bonus Hunt",
   "allowed": [
-    "704d9546c0180ab494bcef05f02745fa3f3e9d3bf61381166744068078cf2a10",
-    "72f69c3c629e1b41393dabd8e6d05af5f18d4fbbfcc16edbf662f4daaa93d764",
     "e86b9598c08fffb58b34ab2d6ff2488840f758b80655589baea70e1de4dec76d",
     "15361cbe4ede725f9a9f3a715ca66c8809c8bec1b25ae879e0de18bedeb30cad",
     "47460adbad05b9a6ff7efa3bbbabd18ecde7a86675be32677a959e433f4a81e3",
@@ -13,6 +11,8 @@
     "67b83e88a8d13ef6689f882ac053d89eab529b35345369cd354bb01e509c8291",
     "29b0cab2e5ca0b5d85e1503ec6bc078a8c9f116c35af8c466eb76aa5b277511c",
     "a83a4a5e5839502bbc6efdb7e6846261cab14abd843b4efd8f21b80f61642d7b",
-    "b47e578eaf89941a2a16504dd1598a2e32de4ac7715f9ded5118171ac96fb837"
+    "b47e578eaf89941a2a16504dd1598a2e32de4ac7715f9ded5118171ac96fb837",
+    "328442a5dcf8308651ae93842d414f750d841f19de3140f871e411f9af3cece4",
+    "e13033f12b7b2641a48bba790a7f4788ea0783f8d0ffd47f6d81c589064c7c10"
   ]
 }

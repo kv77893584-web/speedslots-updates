@@ -1,10 +1,9 @@
 {
-  "version": "1.12.4",
-  "file": "core-1.12.4.asar",
-  "sha256": "f1f5237ecf1b3a6e294d7549b8f51da5d40732d44d497f6697f7cf2fad509797",
-  "notes": "Конкурсы: игра в долларах при любой валюте показа; одна сессия без лишних пауз — максимальная скорость",
+  "version": "1.12.5",
+  "file": "core-1.12.5.asar",
+  "sha256": "09c9bf36d12dbd03ddd06b32506f81e78f5c94b9257e8574422450e5a9e4278a",
+  "notes": "Конкурсы: убран главный тормоз — список конкурсов больше не перерисовывается после каждого спина; показ карточек по 120",
   "allowed": [
-    "7435af54c47cd4a792a8d1047984a527ef299d9242763e9e537174b9ef94cb2a",
     "41d0a30d12971b3a86b3b9fb79f4aa8621de3e50bb7aa10584adb00571f143e7",
     "ecf3b2e42211969c30148e8595eb221806c10717571e9cca7f421b0cd2ac74e2",
     "f39f49f558837daaee59e0f0f1db236fafa527a46997bb44b8bceef28ec5b0ec",
@@ -13,6 +12,7 @@
     "e550562eb718633b08efb70ce840adc57eba808eb83fbd8d4bf16c9584ae6b8b",
     "4747819205c881d727bf690d7afcbce4ad434523aa50d7c999b4cb38ad900825",
     "7f6dc3176c9bcbd4fe6fa167ddf8f3111f1c913f0f4e6b5730bde8a1cc787973",
-    "7e5fd466f694b6b45ef224a7bbbb77c355f1a62406f375080d0b4fcc67ffcd96"
+    "7e5fd466f694b6b45ef224a7bbbb77c355f1a62406f375080d0b4fcc67ffcd96",
+    "f1f5237ecf1b3a6e294d7549b8f51da5d40732d44d497f6697f7cf2fad509797"
   ]
 }

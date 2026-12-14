@@ -1,10 +1,9 @@
 {
-  "version": "1.13.0",
-  "file": "core-1.13.0.asar",
-  "sha256": "1c8d1d28af75672ea61dbf0f48295eb11921bd897e2f65b9907a0e34668fa2e6",
-  "notes": "Конкурсы: новый дизайн Apex — шапка с кубком, слоты слева, список конкурсов справа",
+  "version": "1.14.0",
+  "file": "core-1.14.0.asar",
+  "sha256": "e9c730240b3f07d19ea0632dad7130c4de3d8529db0c637b4803004acb2b2a0e",
+  "notes": "Новый дизайн всего приложения (Apex): фон, верхняя панель, главная, все игры, статистика; темы работают",
   "allowed": [
-    "e550562eb718633b08efb70ce840adc57eba808eb83fbd8d4bf16c9584ae6b8b",
     "4747819205c881d727bf690d7afcbce4ad434523aa50d7c999b4cb38ad900825",
     "7f6dc3176c9bcbd4fe6fa167ddf8f3111f1c913f0f4e6b5730bde8a1cc787973",
     "7e5fd466f694b6b45ef224a7bbbb77c355f1a62406f375080d0b4fcc67ffcd96",
@@ -13,6 +12,7 @@
     "335a6b9f5733cd0731063b24331d7e3d04475d515ec0457722090ab51bab60d3",
     "ae8f0b368a27d000aa911216bc71164fb29d5b08d905ea35ca396dce0585dc06",
     "2972a244bdc4a1861fc297ac15a99f69f459e8629a78d2667192e6e9bdcf10ae",
-    "e0d421012c10322ac61bf140fc27a8f94a4976f720fbf85115ad5622aca2f75b"
+    "e0d421012c10322ac61bf140fc27a8f94a4976f720fbf85115ad5622aca2f75b",
+    "1c8d1d28af75672ea61dbf0f48295eb11921bd897e2f65b9907a0e34668fa2e6"
   ]
 }

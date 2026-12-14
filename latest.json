@@ -1,10 +1,9 @@
 {
-  "version": "1.11.12",
-  "file": "core-1.11.12.asar",
-  "sha256": "95be76eeaf548945a6a77f56f99d3da7974d1cdd14f6aa472dfbc72bf335bc4f",
-  "notes": "Конкурсы: игры в рублях и других валютах — не путает с демо, ставка и профит в валюте игры, мин. ставка конкурса переводится в валюту игры",
+  "version": "1.11.13",
+  "file": "core-1.11.13.asar",
+  "sha256": "c77509a32e28838294884e0477c4adcded71614ee6e0e74b768a4c278127268e",
+  "notes": "Конкурсы: если игра просит «помедленнее» (ERR_ACT) — бот сам притормаживает и крутит дальше; приз без лишних нулей",
   "allowed": [
-    "05b80a01fc4ecde7bb5f9495d2051859c585fc4d69e425b150a35cf93e4f609a",
     "d3581494adf0d77ff595385b1f9c5304b6696a3b05a26b63abf9c77382d816ab",
     "a70270d4c992420fb2fa71c2689e9835d12e4974bf276d24e3a063371c2cfa7b",
     "a982249c2cc29ba9ce20e931b14e24e9eedda2ba9c889e96fa91c99080ff5355",
@@ -13,6 +12,7 @@
     "7435af54c47cd4a792a8d1047984a527ef299d9242763e9e537174b9ef94cb2a",
     "41d0a30d12971b3a86b3b9fb79f4aa8621de3e50bb7aa10584adb00571f143e7",
     "ecf3b2e42211969c30148e8595eb221806c10717571e9cca7f421b0cd2ac74e2",
-    "f39f49f558837daaee59e0f0f1db236fafa527a46997bb44b8bceef28ec5b0ec"
+    "f39f49f558837daaee59e0f0f1db236fafa527a46997bb44b8bceef28ec5b0ec",
+    "95be76eeaf548945a6a77f56f99d3da7974d1cdd14f6aa472dfbc72bf335bc4f"
   ]
 }

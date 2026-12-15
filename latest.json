@@ -1,10 +1,9 @@
 {
-  "version": "1.20.0",
-  "file": "core-1.20.0.asar",
-  "sha256": "dc3be5a9653037439cc936f6d2f3189eec109b0d43985a309474bf95ecf716f2",
-  "notes": "Автоклеймер получает коды с твоего сервера (в том числе из закрытых для веба каналов); понятнее статус «выключен»",
+  "version": "1.21.0",
+  "file": "core-1.21.0.asar",
+  "sha256": "0e4daa03797e8f0e685b854e2cedfd586f872d51fdae6a997042d359a086cf09",
+  "notes": "Кено компактнее, карточки игр одного размера, Слоты скрыты",
   "allowed": [
-    "b497f12363ffbf9e1c866bbfb7584a3fd02d0fd26e3a41fb31c2dc58aa130acd",
     "a9031bf94ed4ea9087073485295dbbecaaff05d6c2ca36c7737422c9fc2a2fde",
     "312a4570bd540e65f90998cb9960d5c4deba6cc5ce86cfd0bd988633b3f84849",
     "0721b044e0b9b13b3c213f3596c5a7799d06222a86f5e394211e9dabed82aa05",
@@ -13,6 +12,7 @@
     "57384d0802463dde62b38ab391ca7fc272429ded0fb565934ab52db44ed7e4f0",
     "400c5f67e6ff9d24f94081aab81e71d6de5ce3dd41848d3544ae5b38a7c8108e",
     "b0266f7ba9449562b363494138c04d013f3e30d7f9c55a7a4dc2a0f18ce39022",
-    "1b8c1069369fdbe45ea307a1a071c426bf9c8f4e97f8338b0b9bf135479c381f"
+    "1b8c1069369fdbe45ea307a1a071c426bf9c8f4e97f8338b0b9bf135479c381f",
+    "dc3be5a9653037439cc936f6d2f3189eec109b0d43985a309474bf95ecf716f2"
   ]
 }

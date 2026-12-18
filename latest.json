@@ -1,10 +1,9 @@
 {
-  "version": "1.21.4",
-  "file": "core-1.21.4.asar",
-  "sha256": "1e0130a9abdaeb3ff64f996aea74d6753c910595025608e4c1365d36e1874498",
-  "notes": "Самый большой икс в истории ставок; умный тормоз при лимите Stake",
+  "version": "1.21.5",
+  "file": "core-1.21.5.asar",
+  "sha256": "0a1bc3ddff11ea813d694369d82f6e410333d57dec01bda9b1046bc69e700fdd",
+  "notes": "Самый большой икс в истории ставок",
   "allowed": [
-    "e4d8d422269d55dede0b226786332ee85db92bd1384acd0280049eaabf21c86e",
     "57384d0802463dde62b38ab391ca7fc272429ded0fb565934ab52db44ed7e4f0",
     "400c5f67e6ff9d24f94081aab81e71d6de5ce3dd41848d3544ae5b38a7c8108e",
     "b0266f7ba9449562b363494138c04d013f3e30d7f9c55a7a4dc2a0f18ce39022",
@@ -13,6 +12,7 @@
     "0e4daa03797e8f0e685b854e2cedfd586f872d51fdae6a997042d359a086cf09",
     "893ba734bd5f31c5435d411e3354661287df9ed5d0dbdbe95b5f4c7f25a8d1a6",
     "163f0ebe21ab447c3f4cfc4589f2f927dce7e6fecf0a5479dc7eb55cca6f552b",
-    "cd6dafa541f21ab438fd2945bdfee9145497c2bb3fdcf3d25c0929b2e495a3b0"
+    "cd6dafa541f21ab438fd2945bdfee9145497c2bb3fdcf3d25c0929b2e495a3b0",
+    "1e0130a9abdaeb3ff64f996aea74d6753c910595025608e4c1365d36e1874498"
   ]
 }

@@ -1,11 +1,9 @@
 {
-  "version": "1.21.2",
-  "file": "core-1.21.2.asar",
-  "sha256": "163f0ebe21ab447c3f4cfc4589f2f927dce7e6fecf0a5479dc7eb55cca6f552b",
-  "notes": "Зеркало stake3062.com; шторка и кнопки ширины в режиме «только бот», статистика не прыгает, подсказка в пресетах",
+  "version": "1.21.4",
+  "file": "core-1.21.4.asar",
+  "sha256": "1e0130a9abdaeb3ff64f996aea74d6753c910595025608e4c1365d36e1874498",
+  "notes": "Самый большой икс в истории ставок; умный тормоз при лимите Stake",
   "allowed": [
-    "0721b044e0b9b13b3c213f3596c5a7799d06222a86f5e394211e9dabed82aa05",
-    "7026a9bc5e261bad2ab773a26a3cc927c442af4b01cd37073ff44194223d6126",
     "e4d8d422269d55dede0b226786332ee85db92bd1384acd0280049eaabf21c86e",
     "57384d0802463dde62b38ab391ca7fc272429ded0fb565934ab52db44ed7e4f0",
     "400c5f67e6ff9d24f94081aab81e71d6de5ce3dd41848d3544ae5b38a7c8108e",
@@ -13,6 +11,8 @@
     "1b8c1069369fdbe45ea307a1a071c426bf9c8f4e97f8338b0b9bf135479c381f",
     "dc3be5a9653037439cc936f6d2f3189eec109b0d43985a309474bf95ecf716f2",
     "0e4daa03797e8f0e685b854e2cedfd586f872d51fdae6a997042d359a086cf09",
-    "893ba734bd5f31c5435d411e3354661287df9ed5d0dbdbe95b5f4c7f25a8d1a6"
+    "893ba734bd5f31c5435d411e3354661287df9ed5d0dbdbe95b5f4c7f25a8d1a6",
+    "163f0ebe21ab447c3f4cfc4589f2f927dce7e6fecf0a5479dc7eb55cca6f552b",
+    "cd6dafa541f21ab438fd2945bdfee9145497c2bb3fdcf3d25c0929b2e495a3b0"
   ]
 }
